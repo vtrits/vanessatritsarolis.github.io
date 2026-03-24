@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanessa Tritsarolis — Copy Director & Brand Voice Architect</title>
+<meta name="description" content="Copy director and brand voice architect with 10+ years building brand voices, leading editorial teams, and writing conversion-focused copy for the professional beauty industry.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --ink:     #0F0E0C;
+    --cream:   #F5F0E8;
+    --copper:  #9B6A3E;
+    --copper2: #C4895A;
+    --warm:    #E8E0D0;
+    --mid:     #6B6355;
+    --light:   #D4C9B5;
+    --white:   #FDFAF5;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--ink);
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ── TYPOGRAPHY ─────────────────────────────────────────────── */
+  .serif { font-family: 'Cormorant Garamond', serif; }
+
+  h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    line-height: 1.1;
+  }
+
+  /* ── NAV ────────────────────────────────────────────────────── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 4rem;
+    background: rgba(15,14,12,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(155,106,62,0.2);
+  }
+
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    letter-spacing: 0.15em;
+    color: var(--cream);
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--light);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--copper2); }
+
+  /* ── HERO ───────────────────────────────────────────────────── */
+  #hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 8rem 4rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--copper);
+    margin-bottom: 2rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards 0.2s;
+  }
+
+  .hero-name {
+    font-size: clamp(4rem, 10vw, 9rem);
+    font-weight: 300;
+    line-height: 0.95;
+    margin-bottom: 0.2em;
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards 0.4s;
+  }
+
+  .hero-name em {
+    font-style: italic;
+    color: var(--copper2);
+  }
+
+  .hero-title {
+    font-size: clamp(1rem, 2vw, 1.35rem);
+    font-weight: 300;
+    color: var(--light);
+    letter-spacing: 0.05em;
+    margin-bottom: 3rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards 0.6s;
+  }
+
+  .hero-statement {
+    max-width: 580px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.3rem, 2.5vw, 1.7rem);
+    font-weight: 300;
+    font-style: italic;
+    line-height: 1.5;
+    color: var(--warm);
+    border-left: 2px solid var(--copper);
+    padding-left: 1.5rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards 0.8s;
+  }
+
+  .hero-cta {
+    margin-top: 3.5rem;
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards 1s;
+  }
+
+  .btn-primary {
+    display: inline-block;
+    padding: 0.85rem 2.2rem;
+    background: var(--copper);
+    color: var(--cream);
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s;
+  }
+
+  .btn-primary:hover {
+    background: var(--copper2);
+    transform: translateY(-1px);
+  }
+
+  .btn-ghost {
+    display: inline-block;
+    padding: 0.85rem 2.2rem;
+    border: 1px solid var(--copper);
+    color: var(--copper2);
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.2s;
+  }
+
+  .btn-ghost:hover {
+    background: rgba(155,106,62,0.1);
+    transform: translateY(-1px);
+  }
+
+  /* Decorative large type background */
+  .hero-bg-text {
+    position: absolute;
+    right: -2rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(8rem, 18vw, 22rem);
+    font-weight: 300;
+    font-style: italic;
+    color: rgba(155,106,62,0.06);
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+    white-space: nowrap;
+  }
+
+  /* ── SECTION SCAFFOLDING ────────────────────────────────────── */
+  section {
+    padding: 7rem 4rem;
+  }
+
+  .section-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--copper);
+    margin-bottom: 1rem;
+    display: block;
+  }
+
+  .section-title {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 300;
+    line-height: 1.05;
+    margin-bottom: 3rem;
+  }
+
+  .rule {
+    width: 3rem;
+    height: 1px;
+    background: var(--copper);
+    margin-bottom: 2rem;
+  }
+
+  /* ── ABOUT ──────────────────────────────────────────────────── */
+  #about {
+    background: var(--cream);
+    color: var(--ink);
+  }
+
+  #about .section-label { color: var(--copper); }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: start;
+  }
+
+  .about-left h2 {
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+    line-height: 1.1;
+    margin-bottom: 2rem;
+    color: var(--ink);
+  }
+
+  .about-left h2 em {
+    color: var(--copper);
+    font-style: italic;
+  }
+
+  .about-body {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #3A3530;
+    margin-bottom: 1.5rem;
+  }
+
+  .about-body strong {
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  .about-right {
+    padding-top: 1rem;
+  }
+
+  .about-stat-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    margin-bottom: 3rem;
+  }
+
+  .stat-block {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 2rem 1.5rem;
+  }
+
+  .stat-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-weight: 300;
+    color: var(--copper2);
+    line-height: 1;
+    margin-bottom: 0.3rem;
+  }
+
+  .stat-label {
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    color: var(--light);
+    text-transform: uppercase;
+  }
+
+  .philosophy-block {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 2.5rem;
+    border-left: 3px solid var(--copper);
+  }
+
+  .philosophy-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-style: italic;
+    font-weight: 300;
+    line-height: 1.5;
+    color: var(--warm);
+    margin-bottom: 1rem;
+  }
+
+  .philosophy-attr {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--copper);
+  }
+
+  /* ── WORK ───────────────────────────────────────────────────── */
+  #work {
+    background: var(--ink);
+  }
+
+  .work-intro {
+    max-width: 600px;
+    margin-bottom: 5rem;
+  }
+
+  .work-intro p {
+    font-size: 1.05rem;
+    color: var(--light);
+    line-height: 1.8;
+  }
+
+  /* Featured work — large cards */
+  .work-featured {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    margin-bottom: 2px;
+  }
+
+  .work-card {
+    position: relative;
+    overflow: hidden;
+    background: #1A1714;
+    cursor: pointer;
+    group: true;
+  }
+
+  .work-card-inner {
+    padding: 3rem;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: background 0.3s;
+    position: relative;
+    z-index: 1;
+  }
+
+  .work-card:hover .work-card-inner {
+    background: rgba(155,106,62,0.08);
+  }
+
+  .work-card-tag {
+    font-size: 0.62rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--copper);
+    margin-bottom: 1rem;
+  }
+
+  .work-card-headline {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 3.5vw, 3rem);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--cream);
+    margin-bottom: 1rem;
+    transition: color 0.3s;
+  }
+
+  .work-card:hover .work-card-headline { color: var(--copper2); }
+
+  .work-card-copy {
+    font-size: 0.88rem;
+    color: var(--mid);
+    line-height: 1.7;
+    max-width: 420px;
+  }
+
+  .work-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .work-card-type {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--mid);
+  }
+
+  .work-card-arrow {
+    color: var(--copper);
+    font-size: 1.2rem;
+    transition: transform 0.2s;
+  }
+
+  .work-card:hover .work-card-arrow { transform: translateX(4px); }
+
+  /* Work card accent — decorative large character */
+  .work-card-bg-char {
+    position: absolute;
+    right: 1.5rem;
+    bottom: -1rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 12rem;
+    font-style: italic;
+    color: rgba(155,106,62,0.06);
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+    z-index: 0;
+  }
+
+  /* Work modal overlay */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(10,9,8,0.95);
+    z-index: 200;
+    overflow-y: auto;
+    padding: 4rem 2rem;
+  }
+
+  .modal-overlay.active { display: flex; align-items: flex-start; justify-content: center; }
+
+  .modal-content {
+    background: var(--ink);
+    border: 1px solid rgba(155,106,62,0.2);
+    max-width: 860px;
+    width: 100%;
+    padding: 4rem;
+    position: relative;
+    animation: fadeUp 0.3s ease;
+  }
+
+  .modal-close {
+    position: absolute;
+    top: 2rem; right: 2rem;
+    background: none;
+    border: none;
+    color: var(--light);
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: color 0.2s;
+    line-height: 1;
+  }
+
+  .modal-close:hover { color: var(--copper2); }
+
+  .modal-tag {
+    font-size: 0.62rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--copper);
+    margin-bottom: 1rem;
+  }
+
+  .modal-title {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 300;
+    margin-bottom: 0.5rem;
+    line-height: 1.1;
+  }
+
+  .modal-title em { color: var(--copper2); font-style: italic; }
+
+  .modal-subtitle {
+    font-size: 1rem;
+    color: var(--mid);
+    margin-bottom: 2.5rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .modal-section-label {
+    font-size: 0.62rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--copper);
+    margin-bottom: 0.75rem;
+    margin-top: 2rem;
+  }
+
+  .modal-body {
+    font-size: 1rem;
+    color: var(--light);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+  }
+
+  .copy-examples {
+    margin-top: 2rem;
+    display: grid;
+    gap: 1rem;
+  }
+
+  .copy-example {
+    background: #1A1714;
+    border-left: 2px solid var(--copper);
+    padding: 1.5rem 2rem;
+  }
+
+  .copy-example-label {
+    font-size: 0.6rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--mid);
+    margin-bottom: 0.5rem;
+  }
+
+  .copy-example-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-style: italic;
+    color: var(--cream);
+    line-height: 1.4;
+  }
+
+  .copy-variants {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+  }
+
+  .copy-variant {
+    background: #1A1714;
+    padding: 1.25rem 1.5rem;
+    border-top: 2px solid var(--copper);
+  }
+
+  .copy-variant-label {
+    font-size: 0.58rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--mid);
+    margin-bottom: 0.4rem;
+  }
+
+  .copy-variant-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--cream);
+    line-height: 1.3;
+  }
+
+  /* ── SKILLS ─────────────────────────────────────────────────── */
+  #skills {
+    background: #141210;
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    margin-top: 1rem;
+  }
+
+  .skill-block {
+    background: #1A1714;
+    padding: 2.5rem;
+    transition: background 0.2s;
+  }
+
+  .skill-block:hover { background: #201E1A; }
+
+  .skill-icon {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.5rem;
+    font-style: italic;
+    color: var(--copper);
+    margin-bottom: 1rem;
+    line-height: 1;
+  }
+
+  .skill-name {
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--cream);
+    margin-bottom: 1rem;
+    font-weight: 500;
+  }
+
+  .skill-items {
+    font-size: 0.85rem;
+    color: var(--mid);
+    line-height: 1.8;
+  }
+
+  /* ── CONTACT ────────────────────────────────────────────────── */
+  #contact {
+    background: var(--cream);
+    color: var(--ink);
+    text-align: center;
+    padding: 8rem 4rem;
+  }
+
+  #contact .section-label { color: var(--copper); }
+
+  #contact h2 {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    margin-bottom: 1.5rem;
+    color: var(--ink);
+  }
+
+  #contact h2 em {
+    color: var(--copper);
+    font-style: italic;
+  }
+
+  #contact p {
+    font-size: 1.1rem;
+    color: #5A5148;
+    max-width: 500px;
+    margin: 0 auto 3rem;
+    line-height: 1.8;
+  }
+
+  .contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+  }
+
+  .contact-links a {
+    display: inline-block;
+    padding: 0.85rem 2rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.2s;
+  }
+
+  .contact-primary {
+    background: var(--copper);
+    color: var(--cream);
+  }
+
+  .contact-primary:hover {
+    background: var(--copper2);
+    transform: translateY(-2px);
+  }
+
+  .contact-secondary {
+    border: 1px solid var(--copper);
+    color: var(--copper);
+  }
+
+  .contact-secondary:hover {
+    background: rgba(155,106,62,0.08);
+    transform: translateY(-2px);
+  }
+
+  .contact-note {
+    font-size: 0.78rem;
+    color: #8A7D6E;
+    letter-spacing: 0.05em;
+  }
+
+  /* ── FOOTER ─────────────────────────────────────────────────── */
+  footer {
+    background: var(--ink);
+    padding: 2.5rem 4rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(155,106,62,0.15);
+  }
+
+  footer .footer-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 0.9rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    color: var(--mid);
+  }
+
+  footer .footer-copy {
+    font-size: 0.7rem;
+    color: var(--mid);
+    letter-spacing: 0.05em;
+  }
+
+  /* ── ANIMATIONS ─────────────────────────────────────────────── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── RESPONSIVE ─────────────────────────────────────────────── */
+  @media (max-width: 900px) {
+    nav { padding: 1.5rem 2rem; }
+    section { padding: 5rem 2rem; }
+    #hero { padding: 7rem 2rem 4rem; }
+    .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .work-featured { grid-template-columns: 1fr; }
+    .skills-grid { grid-template-columns: 1fr 1fr; }
+    .hero-bg-text { display: none; }
+    footer { flex-direction: column; gap: 1rem; text-align: center; }
+    .modal-content { padding: 2.5rem 1.5rem; }
+    .nav-links { display: none; }
+  }
+
+  @media (max-width: 600px) {
+    .skills-grid { grid-template-columns: 1fr; }
+    .about-stat-grid { grid-template-columns: 1fr 1fr; }
+    .copy-variants { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── NAV ──────────────────────────────────────────────────────── -->
+<nav>
+  <a href="#hero" class="nav-logo">Vanessa Tritsarolis</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ── HERO ─────────────────────────────────────────────────────── -->
+<section id="hero">
+  <div class="hero-bg-text">Voice.</div>
+
+  <p class="hero-eyebrow">Copy Director · Brand Voice Architect · Creative Copy Lead</p>
+
+  <h1 class="hero-name serif">
+    Vanessa<br>
+    <em>Tritsarolis</em>
+  </h1>
+
+  <p class="hero-title">
+    10+ years · Professional Beauty · L'Oréal USA · Open to Remote
+  </p>
+
+  <p class="hero-statement">
+    "I believe great copy starts with listening — not to the brief, but to the person on the other side of it."
+  </p>
+
+  <div class="hero-cta">
+    <a href="#work" class="btn-primary">View Work</a>
+    <a href="#contact" class="btn-ghost">Get In Touch</a>
+  </div>
+</section>
+
+<!-- ── ABOUT ─────────────────────────────────────────────────────── -->
+<section id="about">
+  <span class="section-label">About</span>
+
+  <div class="about-grid">
+    <div class="about-left reveal">
+      <h2>I don't just write copy.<br>I build the <em>voice</em> behind it.</h2>
+      <p class="about-body">
+        I joined SalonCentric when there was no brand voice to speak of. I built it from nothing —
+        the frameworks, the standards, the team, and the copy itself. Over a decade,
+        I scaled it across <strong>10+ channels for a $2B+ brand</strong>, leading campaigns
+        from concept through launch and writing conversion-focused copy tied to
+        <strong>millions in revenue</strong>.
+      </p>
+      <p class="about-body">
+        My philosophy is simple: empathy first, precision always.
+        Great copy earns trust before it asks for action. I write the kind of words
+        that make a reader feel understood — and then move them to do something about it.
+      </p>
+      <p class="about-body">
+        I bring direct response discipline to brand storytelling and human empathy
+        to performance copy. The result is work that earns trust and drives action —
+        sometimes in the same sentence.
+      </p>
+      <div style="margin-top:2.5rem;">
+        <a href="mailto:vtritsarolis@gmail.com" class="btn-primary" style="font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;text-decoration:none;padding:0.8rem 2rem;background:var(--copper);color:var(--ink);display:inline-block;transition:all 0.2s;">Let's Talk →</a>
+      </div>
+    </div>
+
+    <div class="about-right reveal">
+      <div class="about-stat-grid">
+        <div class="stat-block">
+          <div class="stat-number">10+</div>
+          <div class="stat-label">Years in Professional Beauty</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number">$2B+</div>
+          <div class="stat-label">Brand Scope</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number">10+</div>
+          <div class="stat-label">Channels Governed</div>
+        </div>
+        <div class="stat-block">
+          <div class="stat-number">0→1</div>
+          <div class="stat-label">Brand Voice Built from Scratch</div>
+        </div>
+      </div>
+
+      <div class="philosophy-block">
+        <p class="philosophy-quote">
+          "When I walk into a new brand situation, I listen first. I absorb everything before I write a word. The copy comes after the understanding."
+        </p>
+        <p class="philosophy-attr">— Vanessa Tritsarolis, Copy Director</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── WORK ──────────────────────────────────────────────────────── -->
+<section id="work">
+  <span class="section-label">Selected Work</span>
+  <h2 class="section-title serif reveal">Copy that converts.<br><em>Voices that last.</em></h2>
+
+  <div class="work-intro reveal">
+    <p>A decade of brand voice, direct response, campaign concepting, editorial, and social copy — built inside one of the world's most demanding brand environments. Every piece below was written, directed, or architected by Vanessa.</p>
+  </div>
+
+  <div class="work-featured">
+
+    <!-- Card 1: #ItTakesAPro -->
+    <div class="work-card reveal" onclick="openModal('modal-itp')">
+      <div class="work-card-inner">
+        <div>
+          <p class="work-card-tag">Brand Identity · Tagline · Campaign</p>
+          <h3 class="work-card-headline serif">#ItTakesAPro</h3>
+          <p class="work-card-copy">A hashtag and brand tagline that became the identity of a national professional beauty distributor — still in use today across every channel.</p>
+        </div>
+        <div class="work-card-footer">
+          <span class="work-card-type">Brand Voice · Tagline Development</span>
+          <span class="work-card-arrow">→</span>
+        </div>
+      </div>
+      <div class="work-card-bg-char">#</div>
+    </div>
+
+    <!-- Card 2: Beauty. Amplified. -->
+    <div class="work-card reveal" onclick="openModal('modal-ba')">
+      <div class="work-card-inner">
+        <div>
+          <p class="work-card-tag">Campaign · Event · Concept</p>
+          <h3 class="work-card-headline serif">Beauty.<br><em>Amplified.</em></h3>
+          <p class="work-card-copy">Campaign theme and naming for SalonCentric's live show experience at America's Beauty Show — branded from the stage name to the show copy.</p>
+        </div>
+        <div class="work-card-footer">
+          <span class="work-card-type">Campaign Concepting · Event Copy</span>
+          <span class="work-card-arrow">→</span>
+        </div>
+      </div>
+      <div class="work-card-bg-char">A</div>
+    </div>
+
+    <!-- Card 3: Holiday Campaign -->
+    <div class="work-card reveal" onclick="openModal('modal-holiday')">
+      <div class="work-card-inner">
+        <div>
+          <p class="work-card-tag">Social · Multi-Platform · Direct Response</p>
+          <h3 class="work-card-headline serif">Wrap Up Wonder. Pining for Profits. Ring In Revenue.</h3>
+          <p class="work-card-copy">Three simultaneous holiday campaign directions, each with a distinct voice and CTA — written to run across Instagram, Pinterest, and Facebook.</p>
+        </div>
+        <div class="work-card-footer">
+          <span class="work-card-type">Social Copy · Campaign · A/B Variants</span>
+          <span class="work-card-arrow">→</span>
+        </div>
+      </div>
+      <div class="work-card-bg-char">✦</div>
+    </div>
+
+    <!-- Card 4: Promo Ad Suite -->
+    <div class="work-card reveal" onclick="openModal('modal-promo')">
+      <div class="work-card-inner">
+        <div>
+          <p class="work-card-tag">Direct Response · Retail Ads · A/B Testing</p>
+          <h3 class="work-card-headline serif">Hot Tools, Hotter Results. Never Basic. Always Essential.</h3>
+          <p class="work-card-copy">A suite of promotional retail ads — each headline punchy, brand-consistent, and built to drive conversion at the point of decision.</p>
+        </div>
+        <div class="work-card-footer">
+          <span class="work-card-type">Direct Response · Retail Copy</span>
+          <span class="work-card-arrow">→</span>
+        </div>
+      </div>
+      <div class="work-card-bg-char">%</div>
+    </div>
+
+    <!-- Card 5: Credit Card Launch -->
+    <div class="work-card reveal" onclick="openModal('modal-cc')">
+      <div class="work-card-inner">
+        <div>
+          <p class="work-card-tag">Product Launch · Direct Response · Print</p>
+          <h3 class="work-card-headline serif">A New, Beautiful Way to Pay.</h3>
+          <p class="work-card-copy">Launch copy for SalonCentric's first-ever branded credit card — from the product tagline to the full trifold direct mail piece.</p>
+        </div>
+        <div class="work-card-footer">
+          <span class="work-card-type">Product Launch · Direct Mail</span>
+          <span class="work-card-arrow">→</span>
+        </div>
+      </div>
+      <div class="work-card-bg-char">$</div>
+    </div>
+
+    <!-- Card 6: Recruitment Social -->
+    <div class="work-card reveal" onclick="openModal('modal-recruit')">
+      <div class="work-card-inner">
+        <div>
+          <p class="work-card-tag">Social · Recruitment · Voice</p>
+          <h3 class="work-card-headline serif">From Work<br>to <em>Werk.</em></h3>
+          <p class="work-card-copy">A recruitment social campaign with personality — seven distinct headlines that speak in the voice of the brand's culture, not HR.</p>
+        </div>
+        <div class="work-card-footer">
+          <span class="work-card-type">Social Copy · Employer Brand</span>
+          <span class="work-card-arrow">→</span>
+        </div>
+      </div>
+      <div class="work-card-bg-char">✦</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── SKILLS ─────────────────────────────────────────────────────── -->
+<section id="skills">
+  <span class="section-label">Core Competencies</span>
+  <h2 class="section-title serif reveal">What I bring<br><em>to the table.</em></h2>
+
+  <div class="skills-grid">
+    <div class="skill-block reveal">
+      <div class="skill-icon">V.</div>
+      <p class="skill-name">Brand Voice Architecture</p>
+      <p class="skill-items">Brand voice systems · Tone frameworks · Messaging hierarchies · Editorial standards · Voice governance · Style guides</p>
+    </div>
+    <div class="skill-block reveal">
+      <div class="skill-icon">DR</div>
+      <p class="skill-name">Direct Response Copy</p>
+      <p class="skill-items">Landing pages · Sales pages · VSL scripting · Email sequences · Acquisition copy · CTAs · Promotional copy</p>
+    </div>
+    <div class="skill-block reveal">
+      <div class="skill-icon">0→1</div>
+      <p class="skill-name">Campaign Concepting</p>
+      <p class="skill-items">Concept development · Campaign naming · Taglines & headlines · 360° integrated campaigns · Event copy · Launch strategy</p>
+    </div>
+    <div class="skill-block reveal">
+      <div class="skill-icon">↗</div>
+      <p class="skill-name">Performance & Growth</p>
+      <p class="skill-items">A/B testing · Conversion rate optimization · Funnel copy · GTM messaging · Semantic SEO · Search intent strategy</p>
+    </div>
+    <div class="skill-block reveal">
+      <div class="skill-icon">✦</div>
+      <p class="skill-name">Editorial & UX</p>
+      <p class="skill-items">Editorial direction · Long-form storytelling · UX microcopy · Content design systems · Information architecture · Copy QA</p>
+    </div>
+    <div class="skill-block reveal">
+      <div class="skill-icon">AI</div>
+      <p class="skill-name">Leadership & AI</p>
+      <p class="skill-items">Copy team management · Writer mentorship · Prompt engineering · Human-in-the-Loop AI · Agile workflow · Notion · EOS</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ────────────────────────────────────────────────────── -->
+<section id="contact">
+  <span class="section-label" style="display:block;text-align:center;">Contact</span>
+  <h2 class="serif reveal">Let's build something<br><em>worth reading.</em></h2>
+  <p class="reveal">I'm open to copy director, brand voice lead, and creative copy leadership roles. Remote-friendly. Available for the right opportunity.</p>
+
+  <div class="contact-links reveal">
+    <a href="mailto:vtritsarolis@gmail.com" class="contact-links-a contact-primary">vtritsarolis@gmail.com</a>
+    <a href="https://linkedin.com/in/vanessatritsarolis" target="_blank" class="contact-links-a contact-secondary">LinkedIn</a>
+  </div>
+
+  <p class="contact-note reveal">727.967.0388 · Clearwater / St. Pete, FL · Open to Remote</p>
+</section>
+
+<!-- ── FOOTER ─────────────────────────────────────────────────────── -->
+<footer>
+  <span class="footer-name">Vanessa Tritsarolis</span>
+  <span class="footer-copy">Copy Director · Brand Voice Architect · © 2026</span>
+</footer>
+
+<!-- ══════════════════════════════════════════════════════════════════ -->
+<!-- MODALS                                                             -->
+<!-- ══════════════════════════════════════════════════════════════════ -->
+
+<!-- Modal: #ItTakesAPro -->
+<div id="modal-itp" class="modal-overlay" onclick="closeModalOutside(event, 'modal-itp')">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal-itp')">×</button>
+    <p class="modal-tag">Brand Identity · Tagline · National Campaign</p>
+    <h2 class="modal-title serif">#ItTakes<em>APro</em></h2>
+    <p class="modal-subtitle">SalonCentric — L'Oréal USA Professional Products Division</p>
+
+    <p class="modal-section-label">The Challenge</p>
+    <p class="modal-body">SalonCentric needed a brand tagline that captured a dual truth: it takes a professional stylist to make the world more beautiful, and it takes a professional distributor like SalonCentric to deliver the best for their business. The tagline needed to work as a hashtag, a brand identity anchor, and a rallying cry for an entire industry.</p>
+
+    <p class="modal-section-label">The Work</p>
+    <p class="modal-body">Developed and pitched the tagline and hashtag that became the identity of the brand — used across national retail, social, events, email, and in-store for years. The line doubled as community-building social copy and a strategic brand position in one.</p>
+
+    <div class="copy-examples">
+      <div class="copy-example">
+        <p class="copy-example-label">Brand Tagline & Hashtag</p>
+        <p class="copy-example-text">#ItTakesAPro</p>
+      </div>
+    </div>
+
+    <p class="modal-section-label">Impact</p>
+    <p class="modal-body">The tagline became SalonCentric's primary brand expression across all touchpoints — from store signage and trade show booths to social media and national advertising. It unified a fragmented brand voice into a single, ownable identity.</p>
+  </div>
+</div>
+
+<!-- Modal: Beauty. Amplified. -->
+<div id="modal-ba" class="modal-overlay" onclick="closeModalOutside(event, 'modal-ba')">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal-ba')">×</button>
+    <p class="modal-tag">Campaign Concepting · Event Branding · Copy Direction</p>
+    <h2 class="modal-title serif">Beauty. <em>Amplified.</em></h2>
+    <p class="modal-subtitle">The Platform at America's Beauty Show — SalonCentric</p>
+
+    <p class="modal-section-label">The Challenge</p>
+    <p class="modal-body">SalonCentric was launching a new live show experience at America's Beauty Show — a high-energy, immersive event featuring the industry's biggest brands and icons. The show needed a name, a theme, and a full suite of copy that captured the energy of a live performance without losing the professional beauty positioning.</p>
+
+    <p class="modal-section-label">The Work</p>
+    <p class="modal-body">Named and themed the entire show experience — "The Platform" as the stage, "Beauty. Amplified." as the campaign line. Directed all copy from the promotional ad through to event signage, including the CTA suite and performer listings.</p>
+
+    <div class="copy-examples">
+      <div class="copy-example">
+        <p class="copy-example-label">Show Name</p>
+        <p class="copy-example-text">The Platform</p>
+      </div>
+      <div class="copy-example">
+        <p class="copy-example-label">Campaign Theme</p>
+        <p class="copy-example-text">Beauty. Amplified.</p>
+      </div>
+      <div class="copy-example">
+        <p class="copy-example-label">Show CTA</p>
+        <p class="copy-example-text">Rock Out With Us at Our New, Must-See Show Experience Featuring Beauty's Biggest Brands and Icons Styling Out Loud!</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal: Holiday Campaign -->
+<div id="modal-holiday" class="modal-overlay" onclick="closeModalOutside(event, 'modal-holiday')">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal-holiday')">×</button>
+    <p class="modal-tag">Social Campaign · Multi-Platform · Direct Response · A/B Variants</p>
+    <h2 class="modal-title serif">2024 Holiday <em>Social Campaign</em></h2>
+    <p class="modal-subtitle">SalonCentric — Instagram, Pinterest, Facebook</p>
+
+    <p class="modal-section-label">The Challenge</p>
+    <p class="modal-body">Drive holiday gift set sales to professional salon owners across social platforms — with distinct copy directions that could be A/B tested simultaneously while maintaining brand voice consistency. Each direction needed its own personality and a clear conversion hook.</p>
+
+    <p class="modal-section-label">The Work</p>
+    <p class="modal-body">Developed three simultaneous campaign directions — each with a distinct headline, sub-copy, and CTA — formatted for Instagram Stories, Instagram Tiles, Facebook Banners, and Pinterest. All three ran concurrently to test message resonance across audiences.</p>
+
+    <div class="copy-variants">
+      <div class="copy-variant">
+        <p class="copy-variant-label">Direction 1</p>
+        <p class="copy-variant-text">Wrap Up Wonder</p>
+      </div>
+      <div class="copy-variant">
+        <p class="copy-variant-label">Direction 2</p>
+        <p class="copy-variant-text">Pining for More Profits?</p>
+      </div>
+      <div class="copy-variant">
+        <p class="copy-variant-label">Direction 3</p>
+        <p class="copy-variant-text">Ring In Extra Revenue</p>
+      </div>
+    </div>
+
+    <p class="modal-section-label">Why It Works</p>
+    <p class="modal-body">Each line speaks to a different emotional register: wonder (aspiration), profits (B2B ROI), revenue (direct conversion). Together they cover the full range of why a salon owner buys — which is exactly how A/B testing should be structured.</p>
+  </div>
+</div>
+
+<!-- Modal: Promo Ad Suite -->
+<div id="modal-promo" class="modal-overlay" onclick="closeModalOutside(event, 'modal-promo')">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal-promo')">×</button>
+    <p class="modal-tag">Direct Response · Retail Advertising · A/B Pairs</p>
+    <h2 class="modal-title serif">Promotional <em>Ad Suite</em></h2>
+    <p class="modal-subtitle">SalonCentric — Retail, In-Store & Digital Advertising</p>
+
+    <p class="modal-section-label">The Work</p>
+    <p class="modal-body">A suite of promotional retail ads — each headline written to be punchy, brand-consistent, and built to drive conversion at the moment of decision. Note the A/B testing instinct: each campaign ran two headline variants against the same offer, testing tone (playful vs. authoritative) and angle (product benefit vs. professional identity).</p>
+
+    <div class="copy-variants">
+      <div class="copy-variant">
+        <p class="copy-variant-label">Tools · Variant A</p>
+        <p class="copy-variant-text">Hot Tools, Hotter Results.</p>
+      </div>
+      <div class="copy-variant">
+        <p class="copy-variant-label">Tools · Variant B</p>
+        <p class="copy-variant-text">Hotter Than Your Blowout.</p>
+      </div>
+      <div class="copy-variant">
+        <p class="copy-variant-label">Thermals</p>
+        <p class="copy-variant-text">More Style, Less Damage.</p>
+      </div>
+      <div class="copy-variant">
+        <p class="copy-variant-label">Essentials · Variant A</p>
+        <p class="copy-variant-text">They're Anything But Basic.</p>
+      </div>
+      <div class="copy-variant">
+        <p class="copy-variant-label">Essentials · Variant B</p>
+        <p class="copy-variant-text">Own the Essentials That Set the Bar.</p>
+      </div>
+      <div class="copy-variant">
+        <p class="copy-variant-label">Essentials · Campaign</p>
+        <p class="copy-variant-text">Never Basic. Always Essential.</p>
+      </div>
+    </div>
+
+    <p class="modal-section-label">The Pattern</p>
+    <p class="modal-body">Every headline follows the same architecture: product truth + emotional payoff + implied identity. The professional stylist isn't just buying tools — they're buying results, status, and proof of expertise. The copy speaks to all three.</p>
+  </div>
+</div>
+
+<!-- Modal: Credit Card Launch -->
+<div id="modal-cc" class="modal-overlay" onclick="closeModalOutside(event, 'modal-cc')">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal-cc')">×</button>
+    <p class="modal-tag">Product Launch · Direct Mail · Direct Response</p>
+    <h2 class="modal-title serif">A New, Beautiful<br><em>Way to Pay.</em></h2>
+    <p class="modal-subtitle">SalonCentric Credit Card Launch — First-Ever Branded Financial Product</p>
+
+    <p class="modal-section-label">The Challenge</p>
+    <p class="modal-body">SalonCentric was launching its first-ever branded credit card — a financial product that needed to feel as aspirational and professional as the beauty brands it helped purchase. The copy needed to drive card applications while staying completely on-brand.</p>
+
+    <p class="modal-section-label">The Work</p>
+    <p class="modal-body">Wrote the full launch copy suite — from the campaign tagline through to the complete trifold direct mail piece, including benefit copy, CTA hierarchy, and product naming conventions.</p>
+
+    <div class="copy-examples">
+      <div class="copy-example">
+        <p class="copy-example-label">Product Positioning Line</p>
+        <p class="copy-example-text">For all your PRO purchases.</p>
+      </div>
+      <div class="copy-example">
+        <p class="copy-example-label">Campaign Tagline</p>
+        <p class="copy-example-text">A New, Beautiful Way to Pay.</p>
+      </div>
+      <div class="copy-example">
+        <p class="copy-example-label">Benefits Hierarchy (Inner Panel)</p>
+        <p class="copy-example-text">More Beauty for Your Business. Get 20% off today. Earn 4% back every day. $1 for each point. $10 reward.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal: Recruitment Social -->
+<div id="modal-recruit" class="modal-overlay" onclick="closeModalOutside(event, 'modal-recruit')">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal-recruit')">×</button>
+    <p class="modal-tag">Social Copy · Employer Brand · Recruitment</p>
+    <h2 class="modal-title serif">From Work<br>to <em>Werk.</em></h2>
+    <p class="modal-subtitle">SalonCentric HR Recruitment Campaign — Social</p>
+
+    <p class="modal-section-label">The Challenge</p>
+    <p class="modal-body">Most recruitment copy sounds like HR wrote it. This campaign needed to sound like the brand — bold, beauty-obsessed, and built for people who take their craft seriously but don't take themselves too seriously.</p>
+
+    <p class="modal-section-label">The Work</p>
+    <p class="modal-body">Wrote a full suite of seven social recruitment ads — each with a distinct personality hook, formatted for Instagram Stories and Grid. The copy speaks directly to beauty industry professionals in their own language.</p>
+
+    <div class="copy-variants">
+      <div class="copy-variant">
+        <p class="copy-variant-label">Ad 1</p>
+        <p class="copy-variant-text">Like Bold Moves? We Do Too.</p>
+      </div>
+      <div class="copy-variant">
+        <p class="copy-variant-label">Ad 2</p>
+        <p class="copy-variant-text">Driven By Passion? We Are Too.</p>
+      </div>
+      <div class="copy-variant">
+        <p class="copy-variant-label">Ad 3</p>
+        <p class="copy-variant-text">Dream Big? We Do Too.</p>
+      </div>
+      <div class="copy-variant">
+        <p class="copy-variant-label">Ad 4</p>
+        <p class="copy-variant-text">Obsessed With Beauty? We Are Too.</p>
+      </div>
+      <div class="copy-variant">
+        <p class="copy-variant-label">Ad 5 — Hero</p>
+        <p class="copy-variant-text">From Work to Werk.</p>
+      </div>
+    </div>
+
+    <p class="modal-section-label">The Craft</p>
+    <p class="modal-body">"From Work to Werk" does everything a great headline should: it's unexpected, it's brand-specific (only a beauty company can say "werk" credibly), it creates an emotional shift in a single line, and it's instantly shareable. That's the bar every piece of copy should be written to.</p>
+  </div>
+</div>
+
+<!-- ── SCRIPTS ─────────────────────────────────────────────────────── -->
+<script>
+  // Modal open/close
+  function openModal(id) {
+    document.getElementById(id).classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal(id) {
+    document.getElementById(id).classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  function closeModalOutside(e, id) {
+    if (e.target === document.getElementById(id)) closeModal(id);
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal-overlay.active').forEach(m => {
+        m.classList.remove('active');
+        document.body.style.overflow = '';
+      });
+    }
+  });
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 80);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+  reveals.forEach(el => observer.observe(el));
+
+  // Style contact links properly
+  document.querySelectorAll('.contact-links a').forEach((a, i) => {
+    a.className = i === 0 ? 'contact-primary' : 'contact-secondary';
+    a.style.cssText = 'display:inline-block;padding:0.85rem 2rem;font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;text-decoration:none;transition:all 0.2s;';
+    if (i === 0) {
+      a.style.background = 'var(--copper)';
+      a.style.color = 'var(--cream)';
+    } else {
+      a.style.border = '1px solid var(--copper)';
+      a.style.color = 'var(--copper)';
+    }
+  });
+</script>
+
+</body>
+</html>
